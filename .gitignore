@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+config.json
+data/
+models/*.onnx
+*.log
+
+models/
+*.npy
+*.npz
+.env*
+*.jpg
+*.jpeg

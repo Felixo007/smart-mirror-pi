@@ -1,0 +1,7 @@
+# Optional face recognition. Base dashboard uses Python's standard library.
+# Python 3.10–3.13, 64-bit Raspberry Pi OS / Linux / Windows.
+# Install in an isolated venv: python -m pip install --only-binary=:all: -r requirements.txt
+# PyPI provides Linux aarch64 wheels; do not mix apt cv2/headless/contrib packages.
+# GUI build is intentional: consent enrollment opens a local camera preview.
+numpy==2.2.6
+opencv-python==4.13.0.92

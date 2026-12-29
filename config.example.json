@@ -1,0 +1,30 @@
+{
+  "mirror": {
+    "title": "Smart Mirror",
+    "timezone": "Europe/Berlin",
+    "locale": "de-DE"
+  },
+  "face": {
+    "enabled": false,
+    "camera_index": 0,
+    "threshold": 0.5,
+    "margin": 0.08,
+    "stable_frames": 3,
+    "models_dir": "models",
+    "data_dir": "data/faces"
+  },
+  "profiles": {
+    "person1": {
+      "display_name": "Dein Vorname",
+      "events": [],
+      "tasks": []
+    }
+  },
+  "weather": {
+    "enabled": false,
+    "label": "Berlin",
+    "latitude": 52.5,
+    "longitude": 13.4,
+    "refresh_minutes": 15
+  }
+}

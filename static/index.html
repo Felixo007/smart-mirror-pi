@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Smart Mirror</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="mirror" aria-label="Smart Mirror">
+    <div id="demo" class="demo" hidden>DEMO · Beispieldaten · Kamera ausgeschaltet</div>
+    <header class="top">
+      <section class="clock-widget" aria-label="Datum und Uhrzeit">
+        <p id="date" class="eyebrow">Willkommen</p>
+        <div class="clock"><time id="time">--:--</time><span id="seconds" aria-hidden="true">--</span></div>
+        <p id="greeting" class="greeting">Schön, dass du da bist.</p>
+      </section>
+      <section id="weather" class="weather" aria-label="Wetter" hidden>
+        <p id="weather-location" class="eyebrow"></p>
+        <p class="weather-value"><span id="weather-temperature"></span><span class="degrees">°</span></p>
+        <p id="weather-description" class="weather-description"></p>
+        <p id="weather-feels" class="muted small"></p>
+        <p id="weather-updated" class="muted tiny"></p>
+        <a href="https://open-meteo.com/" class="credit" rel="noreferrer" tabindex="-1">Wetter: Open-Meteo · CC BY 4.0</a>
+      </section>
+    </header>
+
+    <section class="reflection-space" aria-hidden="true"></section>
+
+    <section id="personal" class="personal" hidden aria-label="Persönliche Übersicht">
+      <div class="widget">
+        <div class="section-label"><span class="line"></span><h2>Deine Termine</h2></div>
+        <p class="widget-note">Lokal eingetragene Übersicht</p>
+        <ul id="events" class="events"></ul>
+        <p id="events-empty" class="empty" hidden>Keine Termine eingetragen.</p>
+      </div>
+      <div class="widget">
+        <div class="section-label"><span class="line"></span><h2>Für deinen Tag</h2></div>
+        <ul id="tasks" class="tasks"></ul>
+        <p id="tasks-empty" class="empty" hidden>Keine Aufgaben eingetragen.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">◯</span><span>SMART MIRROR</span></div>
+      <p id="status" class="status" role="status">Verbindung wird hergestellt</p>
+      <p id="weather-status" class="weather-status" hidden>Wetter derzeit nicht verfügbar</p>
+    </footer>
+  </main>
+  <noscript>Bitte JavaScript im lokalen Browser aktivieren. Es werden keine persönlichen Daten angezeigt.</noscript>
+</body>
+</html>
